@@ -1,0 +1,15 @@
+# Se conservan los atajos predeterminados salvo Espacio.
+# Navegacion: h/j/k/l o flechas; g g inicio; G final.
+# Archivos: Enter abrir; o abrir; O elegir aplicacion; Tab informacion.
+# Seleccion: v seleccion visual; V deseleccion visual; Ctrl+a seleccionar todo.
+# Operaciones: y copiar; x cortar; p pegar; a crear; r renombrar;
+#             d papelera; D eliminar permanentemente; . mostrar ocultos.
+# Busqueda: / buscar; n siguiente; N anterior; z buscar con fzf; Z saltar con zoxide.
+# Otros: ~ o F1 ayuda; q salir; Q salir sin guardar el directorio para el wrapper.
+# La lista completa y actualizada se puede consultar con ~ o F1.
+
+[[mgr.prepend_keymap]]
+on   = "<Space>"
+for  = "unix"
+run  = "shell 'p=%h; if [ -d \"$p\" ]; then cd -- \"$p\"; fi; exec \"$SHELL\"' --block"
+desc = "Abrir shell en la carpeta bajo el cursor"

@@ -1,0 +1,9 @@
+[mgr]
+# Paneles: directorio padre, directorio actual y vista previa (como lf).
+ratio = [1, 2, 3]
+show_hidden = true
+
+[opener]
+edit = [
+    { run = 'nvim %s', desc = 'Neovim', block = true, for = 'unix' },
+]

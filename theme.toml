@@ -1,0 +1,21 @@
+# Acentos Tokyo Night para combinar con Neovim y el fondo de Ghostty.
+[mgr]
+cwd = { fg = "#7aa2f7" }
+border_style = { fg = "#414868" }
+
+[indicator]
+parent = { fg = "#565f89" }
+current = { fg = "#c0caf5", bg = "#283457", bold = true }
+preview = { fg = "#565f89" }
+
+[tabs]
+active = { fg = "#1a1b26", bg = "#7aa2f7", bold = true }
+inactive = { fg = "#a9b1d6", bg = "#292e42" }
+
+[mode]
+normal_main = { fg = "#1a1b26", bg = "#7aa2f7", bold = true }
+normal_alt = { fg = "#7aa2f7", bg = "#292e42" }
+select_main = { fg = "#1a1b26", bg = "#9ece6a", bold = true }
+select_alt = { fg = "#9ece6a", bg = "#292e42" }
+unset_main = { fg = "#1a1b26", bg = "#f7768e", bold = true }
+unset_alt = { fg = "#f7768e", bg = "#292e42" }

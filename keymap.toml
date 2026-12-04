@@ -11,5 +11,5 @@
 [[mgr.prepend_keymap]]
 on   = "<Space>"
 for  = "unix"
-run  = "shell 'p=%h; if [ -d \"$p\" ]; then cd -- \"$p\"; fi; exec \"$SHELL\"' --block"
+run  = "shell 'p=%h; if [ -d \"$p\" ]; then cd -- \"$p\"; fi; if command -v fish >/dev/null 2>&1; then exec fish; fi; exec \"${SHELL:-/bin/sh}\"' --block"
 desc = "Abrir shell en la carpeta bajo el cursor"
